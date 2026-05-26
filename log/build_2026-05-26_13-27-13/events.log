@@ -1,0 +1,181 @@
+[0.000000] (-) TimerEvent: {}
+[0.000437] (multi_sensor_interface) JobQueued: {'identifier': 'multi_sensor_interface', 'dependencies': OrderedDict()}
+[0.000498] (multi_sensor_interface) JobStarted: {'identifier': 'multi_sensor_interface'}
+[0.006318] (multi_sensor_interface) JobProgress: {'identifier': 'multi_sensor_interface', 'progress': 'cmake'}
+[0.006703] (multi_sensor_interface) Command: {'cmd': ['/usr/bin/cmake', '/home/avinash/Documents/multi_sensor_interface', '-DCATKIN_INSTALL_INTO_PREFIX_ROOT=0', '-DCATKIN_SYMLINK_INSTALL=ON', '-DCMAKE_INSTALL_PREFIX=/home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface'], 'cwd': '/home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'avinash'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/avinash'), ('OLDPWD', '/home/avinash/Documents'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1805'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'avinash'), ('IGN_GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'avinash'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/avinash/.npm-global/bin:/usr/bin:/home/avinash/.local/bin:/home/avinash/.npm-global/bin:/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/avinash-HP-Laptop-15s-fr4xxx:@/tmp/.ICE-unix/1780,unix/avinash-HP-Laptop-15s-fr4xxx:/tmp/.ICE-unix/1780'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/4de6de6d_f7ff_4ceb_85c7_a283741f6fb3'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('IGN_GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface'), ('TURTLEBOT3_MODEL', 'burger'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800')]), 'shell': False}
+[0.077278] (multi_sensor_interface) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.084189] (multi_sensor_interface) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.099638] (-) TimerEvent: {}
+[0.153003] (multi_sensor_interface) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.158312] (multi_sensor_interface) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.158595] (multi_sensor_interface) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.159201] (multi_sensor_interface) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.161374] (multi_sensor_interface) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.199746] (-) TimerEvent: {}
+[0.300284] (-) TimerEvent: {}
+[0.310049] (multi_sensor_interface) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.394261] (multi_sensor_interface) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.400334] (-) TimerEvent: {}
+[0.427670] (multi_sensor_interface) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.432249] (multi_sensor_interface) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.439125] (multi_sensor_interface) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.448848] (multi_sensor_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.460320] (multi_sensor_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.490923] (multi_sensor_interface) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.492876] (multi_sensor_interface) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.500433] (-) TimerEvent: {}
+[0.558241] (multi_sensor_interface) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.580077] (multi_sensor_interface) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.600762] (-) TimerEvent: {}
+[0.610330] (multi_sensor_interface) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.626804] (multi_sensor_interface) StdoutLine: {'line': b'-- Looking for C++ include pthread.h\n'}
+[0.697308] (multi_sensor_interface) StdoutLine: {'line': b'-- Looking for C++ include pthread.h - found\n'}
+[0.697558] (multi_sensor_interface) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.700759] (-) TimerEvent: {}
+[0.767629] (multi_sensor_interface) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[0.768721] (multi_sensor_interface) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[0.800879] (-) TimerEvent: {}
+[0.818842] (multi_sensor_interface) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.895850] (multi_sensor_interface) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.900954] (-) TimerEvent: {}
+[0.909588] (multi_sensor_interface) StdoutLine: {'line': b'-- Generating done\n'}
+[0.911273] (multi_sensor_interface) StderrLine: {'line': b'\x1b[33mCMake Warning:\n'}
+[0.911420] (multi_sensor_interface) StderrLine: {'line': b'  Manually-specified variables were not used by the project:\n'}
+[0.911484] (multi_sensor_interface) StderrLine: {'line': b'\n'}
+[0.911531] (multi_sensor_interface) StderrLine: {'line': b'    CATKIN_INSTALL_INTO_PREFIX_ROOT\n'}
+[0.911579] (multi_sensor_interface) StderrLine: {'line': b'    CATKIN_SYMLINK_INSTALL\n'}
+[0.911623] (multi_sensor_interface) StderrLine: {'line': b'\n'}
+[0.911667] (multi_sensor_interface) StderrLine: {'line': b'\x1b[0m\n'}
+[0.915977] (multi_sensor_interface) StdoutLine: {'line': b'-- Build files have been written to: /home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface\n'}
+[0.923106] (multi_sensor_interface) CommandEnded: {'returncode': 0}
+[0.923647] (multi_sensor_interface) JobProgress: {'identifier': 'multi_sensor_interface', 'progress': 'build'}
+[0.924529] (multi_sensor_interface) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface', '--', '-j8', '-l8'], 'cwd': '/home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'avinash'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/avinash'), ('OLDPWD', '/home/avinash/Documents'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1805'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'avinash'), ('IGN_GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'avinash'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/avinash/.npm-global/bin:/usr/bin:/home/avinash/.local/bin:/home/avinash/.npm-global/bin:/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/avinash-HP-Laptop-15s-fr4xxx:@/tmp/.ICE-unix/1780,unix/avinash-HP-Laptop-15s-fr4xxx:/tmp/.ICE-unix/1780'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/4de6de6d_f7ff_4ceb_85c7_a283741f6fb3'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('IGN_GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface'), ('TURTLEBOT3_MODEL', 'burger'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800')]), 'shell': False}
+[0.965102] (multi_sensor_interface) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/imu_monitor.dir/src/imu_monitor.cpp.o\x1b[0m\n'}
+[0.965301] (multi_sensor_interface) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/lidar_processor.dir/src/lidar_processor.cpp.o\x1b[0m\n'}
+[0.965368] (multi_sensor_interface) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/camera_processor.dir/src/camera_processor.cpp.o\x1b[0m\n'}
+[1.001310] (-) TimerEvent: {}
+[1.101946] (-) TimerEvent: {}
+[1.202456] (-) TimerEvent: {}
+[1.303016] (-) TimerEvent: {}
+[1.403421] (-) TimerEvent: {}
+[1.503833] (-) TimerEvent: {}
+[1.604442] (-) TimerEvent: {}
+[1.705141] (-) TimerEvent: {}
+[1.805562] (-) TimerEvent: {}
+[1.905911] (-) TimerEvent: {}
+[2.006264] (-) TimerEvent: {}
+[2.106800] (-) TimerEvent: {}
+[2.207451] (-) TimerEvent: {}
+[2.308132] (-) TimerEvent: {}
+[2.408816] (-) TimerEvent: {}
+[2.509446] (-) TimerEvent: {}
+[2.609810] (-) TimerEvent: {}
+[2.710312] (-) TimerEvent: {}
+[2.810993] (-) TimerEvent: {}
+[2.911670] (-) TimerEvent: {}
+[3.012289] (-) TimerEvent: {}
+[3.112942] (-) TimerEvent: {}
+[3.213353] (-) TimerEvent: {}
+[3.313899] (-) TimerEvent: {}
+[3.414284] (-) TimerEvent: {}
+[3.514829] (-) TimerEvent: {}
+[3.615408] (-) TimerEvent: {}
+[3.715926] (-) TimerEvent: {}
+[3.816460] (-) TimerEvent: {}
+[3.916938] (-) TimerEvent: {}
+[4.017280] (-) TimerEvent: {}
+[4.117841] (-) TimerEvent: {}
+[4.218418] (-) TimerEvent: {}
+[4.319023] (-) TimerEvent: {}
+[4.419561] (-) TimerEvent: {}
+[4.520117] (-) TimerEvent: {}
+[4.620695] (-) TimerEvent: {}
+[4.721336] (-) TimerEvent: {}
+[4.822099] (-) TimerEvent: {}
+[4.922728] (-) TimerEvent: {}
+[5.023301] (-) TimerEvent: {}
+[5.123850] (-) TimerEvent: {}
+[5.224262] (-) TimerEvent: {}
+[5.324854] (-) TimerEvent: {}
+[5.425423] (-) TimerEvent: {}
+[5.526189] (-) TimerEvent: {}
+[5.626920] (-) TimerEvent: {}
+[5.727483] (-) TimerEvent: {}
+[5.828048] (-) TimerEvent: {}
+[5.928722] (-) TimerEvent: {}
+[6.029348] (-) TimerEvent: {}
+[6.130015] (-) TimerEvent: {}
+[6.230715] (-) TimerEvent: {}
+[6.331253] (-) TimerEvent: {}
+[6.431840] (-) TimerEvent: {}
+[6.532324] (-) TimerEvent: {}
+[6.632949] (-) TimerEvent: {}
+[6.733518] (-) TimerEvent: {}
+[6.834234] (-) TimerEvent: {}
+[6.934842] (-) TimerEvent: {}
+[7.035491] (-) TimerEvent: {}
+[7.136245] (-) TimerEvent: {}
+[7.236797] (-) TimerEvent: {}
+[7.337331] (-) TimerEvent: {}
+[7.437627] (-) TimerEvent: {}
+[7.537961] (-) TimerEvent: {}
+[7.638506] (-) TimerEvent: {}
+[7.739066] (-) TimerEvent: {}
+[7.839436] (-) TimerEvent: {}
+[7.939768] (-) TimerEvent: {}
+[8.040080] (-) TimerEvent: {}
+[8.140454] (-) TimerEvent: {}
+[8.240808] (-) TimerEvent: {}
+[8.341170] (-) TimerEvent: {}
+[8.441543] (-) TimerEvent: {}
+[8.541925] (-) TimerEvent: {}
+[8.642409] (-) TimerEvent: {}
+[8.657083] (multi_sensor_interface) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX executable imu_monitor\x1b[0m\n'}
+[8.675013] (multi_sensor_interface) StdoutLine: {'line': b'[ 83%] \x1b[32m\x1b[1mLinking CXX executable lidar_processor\x1b[0m\n'}
+[8.742588] (-) TimerEvent: {}
+[8.761116] (multi_sensor_interface) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable camera_processor\x1b[0m\n'}
+[8.842848] (-) TimerEvent: {}
+[8.943645] (-) TimerEvent: {}
+[9.044385] (-) TimerEvent: {}
+[9.144779] (-) TimerEvent: {}
+[9.218758] (multi_sensor_interface) StdoutLine: {'line': b'[100%] Built target imu_monitor\n'}
+[9.244895] (-) TimerEvent: {}
+[9.304277] (multi_sensor_interface) StdoutLine: {'line': b'[100%] Built target camera_processor\n'}
+[9.308377] (multi_sensor_interface) StdoutLine: {'line': b'[100%] Built target lidar_processor\n'}
+[9.319113] (multi_sensor_interface) CommandEnded: {'returncode': 0}
+[9.320083] (multi_sensor_interface) JobProgress: {'identifier': 'multi_sensor_interface', 'progress': 'install'}
+[9.327972] (multi_sensor_interface) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface'], 'cwd': '/home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'avinash'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/avinash'), ('OLDPWD', '/home/avinash/Documents'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '1805'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'avinash'), ('IGN_GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'avinash'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/avinash/.npm-global/bin:/usr/bin:/home/avinash/.local/bin:/home/avinash/.npm-global/bin:/usr/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/avinash-HP-Laptop-15s-fr4xxx:@/tmp/.ICE-unix/1780,unix/avinash-HP-Laptop-15s-fr4xxx:/tmp/.ICE-unix/1780'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/4de6de6d_f7ff_4ceb_85c7_a283741f6fb3'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('IGN_GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface'), ('TURTLEBOT3_MODEL', 'burger'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800')]), 'shell': False}
+[9.335887] (multi_sensor_interface) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[9.336383] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/lib/multi_sensor_interface/camera_processor\n'}
+[9.339883] (multi_sensor_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/lib/multi_sensor_interface/camera_processor" to ""\n'}
+[9.340093] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/lib/multi_sensor_interface/lidar_processor\n'}
+[9.343327] (multi_sensor_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/lib/multi_sensor_interface/lidar_processor" to ""\n'}
+[9.343494] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/lib/multi_sensor_interface/imu_monitor\n'}
+[9.344969] (-) TimerEvent: {}
+[9.346875] (multi_sensor_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/lib/multi_sensor_interface/imu_monitor" to ""\n'}
+[9.347063] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/launch\n'}
+[9.347219] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/launch/multi_sensor_interface_launch.py\n'}
+[9.347353] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/urdf\n'}
+[9.347428] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/urdf/four_wheel_robot_with_sensors.urdf\n'}
+[9.347593] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/worlds\n'}
+[9.347682] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/worlds/multi_sensor.world\n'}
+[9.347791] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/config\n'}
+[9.347890] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/config/sensor_config.yaml\n'}
+[9.347981] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/ament_index/resource_index/package_run_dependencies/multi_sensor_interface\n'}
+[9.348116] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/ament_index/resource_index/parent_prefix_path/multi_sensor_interface\n'}
+[9.348266] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/environment/ament_prefix_path.sh\n'}
+[9.348324] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/environment/ament_prefix_path.dsv\n'}
+[9.348376] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/environment/path.sh\n'}
+[9.348470] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/environment/path.dsv\n'}
+[9.348520] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/local_setup.bash\n'}
+[9.349397] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/local_setup.sh\n'}
+[9.349524] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/local_setup.zsh\n'}
+[9.349575] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/local_setup.dsv\n'}
+[9.349621] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/package.dsv\n'}
+[9.349666] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/ament_index/resource_index/packages/multi_sensor_interface\n'}
+[9.349745] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/cmake/multi_sensor_interfaceConfig.cmake\n'}
+[9.349815] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/cmake/multi_sensor_interfaceConfig-version.cmake\n'}
+[9.349878] (multi_sensor_interface) StdoutLine: {'line': b'-- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/package.xml\n'}
+[9.351398] (multi_sensor_interface) CommandEnded: {'returncode': 0}
+[9.368308] (multi_sensor_interface) JobEnded: {'identifier': 'multi_sensor_interface', 'rc': 0}
+[9.369130] (-) EventReactorShutdown: {}

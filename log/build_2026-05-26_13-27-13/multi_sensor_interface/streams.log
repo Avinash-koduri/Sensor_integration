@@ -1,0 +1,80 @@
+[0.008s] Invoking command in '/home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface': /usr/bin/cmake /home/avinash/Documents/multi_sensor_interface -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface
+[0.077s] -- The CXX compiler identification is GNU 11.4.0
+[0.084s] -- Detecting CXX compiler ABI info
+[0.153s] -- Detecting CXX compiler ABI info - done
+[0.158s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.158s] -- Detecting CXX compile features
+[0.159s] -- Detecting CXX compile features - done
+[0.161s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.310s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.394s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[0.427s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.432s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.439s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.449s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.460s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.491s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.492s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.558s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.580s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.610s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.626s] -- Looking for C++ include pthread.h
+[0.697s] -- Looking for C++ include pthread.h - found
+[0.697s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.767s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.768s] -- Found Threads: TRUE  
+[0.819s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.895s] -- Configuring done
+[0.909s] -- Generating done
+[0.911s] [33mCMake Warning:
+[0.911s]   Manually-specified variables were not used by the project:
+[0.911s] 
+[0.911s]     CATKIN_INSTALL_INTO_PREFIX_ROOT
+[0.911s]     CATKIN_SYMLINK_INSTALL
+[0.911s] 
+[0.911s] [0m
+[0.915s] -- Build files have been written to: /home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface
+[0.923s] Invoked command in '/home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface' returned '0': /usr/bin/cmake /home/avinash/Documents/multi_sensor_interface -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface
+[0.925s] Invoking command in '/home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface': /usr/bin/cmake --build /home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface -- -j8 -l8
+[0.965s] [ 50%] [32mBuilding CXX object CMakeFiles/imu_monitor.dir/src/imu_monitor.cpp.o[0m
+[0.965s] [ 50%] [32mBuilding CXX object CMakeFiles/lidar_processor.dir/src/lidar_processor.cpp.o[0m
+[0.965s] [ 50%] [32mBuilding CXX object CMakeFiles/camera_processor.dir/src/camera_processor.cpp.o[0m
+[8.657s] [ 66%] [32m[1mLinking CXX executable imu_monitor[0m
+[8.675s] [ 83%] [32m[1mLinking CXX executable lidar_processor[0m
+[8.761s] [100%] [32m[1mLinking CXX executable camera_processor[0m
+[9.218s] [100%] Built target imu_monitor
+[9.304s] [100%] Built target camera_processor
+[9.308s] [100%] Built target lidar_processor
+[9.319s] Invoked command in '/home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface' returned '0': /usr/bin/cmake --build /home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface -- -j8 -l8
+[9.328s] Invoking command in '/home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface': /usr/bin/cmake --install /home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface
+[9.336s] -- Install configuration: ""
+[9.336s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/lib/multi_sensor_interface/camera_processor
+[9.339s] -- Set runtime path of "/home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/lib/multi_sensor_interface/camera_processor" to ""
+[9.340s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/lib/multi_sensor_interface/lidar_processor
+[9.343s] -- Set runtime path of "/home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/lib/multi_sensor_interface/lidar_processor" to ""
+[9.343s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/lib/multi_sensor_interface/imu_monitor
+[9.346s] -- Set runtime path of "/home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/lib/multi_sensor_interface/imu_monitor" to ""
+[9.347s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/launch
+[9.347s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/launch/multi_sensor_interface_launch.py
+[9.347s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/urdf
+[9.347s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/urdf/four_wheel_robot_with_sensors.urdf
+[9.347s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/worlds
+[9.347s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/worlds/multi_sensor.world
+[9.347s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/config
+[9.347s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/config/sensor_config.yaml
+[9.348s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/ament_index/resource_index/package_run_dependencies/multi_sensor_interface
+[9.348s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/ament_index/resource_index/parent_prefix_path/multi_sensor_interface
+[9.348s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/environment/ament_prefix_path.sh
+[9.348s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/environment/ament_prefix_path.dsv
+[9.348s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/environment/path.sh
+[9.348s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/environment/path.dsv
+[9.348s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/local_setup.bash
+[9.349s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/local_setup.sh
+[9.349s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/local_setup.zsh
+[9.349s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/local_setup.dsv
+[9.349s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/package.dsv
+[9.349s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/ament_index/resource_index/packages/multi_sensor_interface
+[9.349s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/cmake/multi_sensor_interfaceConfig.cmake
+[9.349s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/cmake/multi_sensor_interfaceConfig-version.cmake
+[9.349s] -- Installing: /home/avinash/Documents/multi_sensor_interface/install/multi_sensor_interface/share/multi_sensor_interface/package.xml
+[9.351s] Invoked command in '/home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface' returned '0': /usr/bin/cmake --install /home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface

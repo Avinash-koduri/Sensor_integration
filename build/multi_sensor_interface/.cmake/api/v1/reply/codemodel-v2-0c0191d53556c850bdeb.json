@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-e104702cef01ef10bc8f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "multi_sensor_interface",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "camera_processor::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-camera_processor-7cddab4ea6734e58a28f.json",
+					"name" : "camera_processor",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "imu_monitor::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-imu_monitor-a0fbc8d57006d1b17143.json",
+					"name" : "imu_monitor",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidar_processor::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidar_processor-01d3052779bb78ca83cc.json",
+					"name" : "lidar_processor",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "multi_sensor_interface_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-multi_sensor_interface_uninstall-cc6a16de41feace1bb17.json",
+					"name" : "multi_sensor_interface_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-9f22b6f92d330c73c8a1.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/avinash/Documents/multi_sensor_interface/build/multi_sensor_interface",
+		"source" : "/home/avinash/Documents/multi_sensor_interface"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

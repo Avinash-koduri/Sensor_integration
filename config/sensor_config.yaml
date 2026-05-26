@@ -1,0 +1,16 @@
+camera_processor:
+  ros__parameters:
+    camera.image_topic: "/camera/image_raw"
+    camera.processed_topic: "/camera/processed"
+
+lidar_processor:
+  ros__parameters:
+    lidar.scan_topic: "/scan"
+    lidar.filtered_topic: "/scan/filtered"
+    lidar.min_valid_range: 0.05
+    lidar.max_valid_range: 30.0
+
+imu_monitor:
+  ros__parameters:
+    imu.imu_topic: "/imu/data"
+    imu.processed_topic: "/imu/processed"
